@@ -17,7 +17,7 @@
     "gsap": "^3.13.0",
     "lucide-react": "^0.525.0",
     "nanoid": "^5.1.5",
-    "next": "15.3.5",
+    "next": "15.3.8",
     "normalize-text": "^2.6.0",
     "parse-json": "^8.3.0",
     "postcode": "^5.1.0",
